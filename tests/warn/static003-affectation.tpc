@@ -1,0 +1,8 @@
+int g(int b){
+    static char a;
+    a = b;
+    return a;
+}
+int main(void){
+    return g(1);
+}

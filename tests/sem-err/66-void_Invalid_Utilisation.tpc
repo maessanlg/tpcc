@@ -1,0 +1,9 @@
+void f(void){}
+
+int g(int a){return 1;}
+
+int main(void)
+{
+    g(f());
+    return g(f());
+}

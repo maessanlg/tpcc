@@ -1,0 +1,7 @@
+int a;
+
+int f(char a){return a;}
+
+int main(void){
+    return f(a);
+}

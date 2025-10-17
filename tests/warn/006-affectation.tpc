@@ -1,0 +1,12 @@
+int f(void){
+    return 1;
+}
+int g(int b){
+    char a;
+    a = f() + b + a;
+    return a;
+}
+
+int main(void){
+    return g(1);
+}

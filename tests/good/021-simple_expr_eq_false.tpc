@@ -1,0 +1,7 @@
+// >>> 0
+
+/* eq un peu compliqué faux */
+
+int main(void){
+    return (! 1) <= ( - 'a');
+}

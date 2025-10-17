@@ -1,0 +1,7 @@
+// >>> 0
+
+/* geq faux */
+
+int main(void){
+    return (! 1) >= ('a');
+}

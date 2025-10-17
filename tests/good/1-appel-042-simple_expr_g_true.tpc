@@ -1,0 +1,7 @@
+// >>> 1
+
+/* g vrai*/
+
+int f(void){
+    return 'b' > 'a';
+}int main(void){return f();}

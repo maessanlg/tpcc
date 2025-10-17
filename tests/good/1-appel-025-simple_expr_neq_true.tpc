@@ -1,0 +1,7 @@
+// >>> 1
+
+/* negalité vrai entre un nombre négatif et un caractere lit */
+
+int f(void){
+    return 'a' != - 1;
+}int main(void){return f();}

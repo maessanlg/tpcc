@@ -1,0 +1,17 @@
+// NotAfunction
+
+char a;
+
+char b(char g, char t) {
+    return 'h';
+}
+
+char okey(char v) {
+    char b;
+    b = b('r', b);
+    return 'a';
+}
+
+int main(void) {
+    return 1;
+}

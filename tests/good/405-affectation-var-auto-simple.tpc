@@ -1,0 +1,12 @@
+int f(int a, int b, int c, int d, int e, int f, int h){
+    static int truc;
+    int var;
+    var = a + b + c + d + e + f + h;
+    return var;
+}
+
+int main(void){
+    int a;
+    a = f(1, 2, 3, 4, 5, 6, 7);
+    return a;
+}

@@ -1,0 +1,6 @@
+// retour attendu 123
+
+/* expression num simple */
+int main(void){
+    return 123;
+}

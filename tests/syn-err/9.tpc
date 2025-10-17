@@ -1,0 +1,6 @@
+static int globalVar; 
+
+int main() {
+    int localVar = 10;
+    return localVar;
+}

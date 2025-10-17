@@ -1,0 +1,10 @@
+// WrongReturn
+/* return un charactere alors que void attendu */
+
+void f(void){
+    return 'a';
+}
+
+int main(void){
+    return 0;
+}

@@ -1,0 +1,8 @@
+
+
+int main(void){
+    char a; 
+    if (a && 123 || 456 && ! a || 789)
+        return 123 ;
+    return 0;
+}

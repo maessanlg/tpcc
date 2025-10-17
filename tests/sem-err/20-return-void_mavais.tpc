@@ -1,0 +1,10 @@
+// WrongReturn
+/* return un entier alors que void attendu */
+
+void f(void){
+    return 1;
+}
+
+int main(void){
+    return 0;
+}

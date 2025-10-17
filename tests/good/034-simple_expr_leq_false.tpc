@@ -1,0 +1,7 @@
+// >>> 0
+
+/* leq fausse */
+
+int main(void){
+    return 1 <= 0;
+}

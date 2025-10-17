@@ -1,0 +1,7 @@
+// >>> 1
+
+/* lower vrai */
+
+int main(void){
+    return 0 < 'a';
+}

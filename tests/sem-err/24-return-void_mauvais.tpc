@@ -1,0 +1,10 @@
+// WrongReturn
+/* return une expression de type int alors que void attendu */
+
+void f(char a){
+    return 1 == 2;
+}
+
+int main(void){
+    return 0;
+}

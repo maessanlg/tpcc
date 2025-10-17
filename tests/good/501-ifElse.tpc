@@ -1,0 +1,11 @@
+
+
+int main(void){
+    char a; 
+    if (123 && !123)
+        return 1 ;
+    else 
+        return 2;
+
+    return 3;
+}

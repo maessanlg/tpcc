@@ -1,0 +1,6 @@
+// >>> 97
+
+/* ne fait rien normalement */
+int main(void){
+    return + 'a';
+}

@@ -1,0 +1,7 @@
+// >>> 1
+
+/* leq vrai entr entier */
+
+int f(void){
+    return 1 <= 1;
+}int main(void){return f();}

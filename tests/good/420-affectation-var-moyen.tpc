@@ -1,0 +1,70 @@
+int bonjour;
+int a;
+int b;
+int c;
+int d;
+int e;
+int f;
+int g;
+int h;
+int i;
+int j;
+int k;
+
+int fonction1(int a,int b,int c,int d,int e,int f,int g,int h,int i,int j,int k){
+    a = b;
+    b = c;
+    c = d;
+    d = e;
+    e = f;
+    f = g;
+    g = h;
+    h = i;
+    i = j;
+    j = k;
+    k = bonjour;
+    return a + b+c+d+e+f+g+h+i+j+k+bonjour;
+}
+
+int fonction2(void){
+    a = 1;
+    b = 2;
+    c = 3;
+    d = 4;
+    e = 5;
+    f = 6;
+    g = 7;
+    h = 8;
+    i = 9;
+    j = 10;
+    k = 11;
+    return a + b+c+d+e+f+g+h+i+j+k+bonjour;
+}
+
+int main(void){
+    static int a;
+    static int b;
+    static int c;
+    static int d;
+    static int e;
+    static int f;
+    int tmp;
+    static int g;
+    static int h;
+    static int i;
+    static int j;
+    static int k;
+    a = 1;
+    b = 2;
+    c = 3;
+    d = 4;
+    e = 5;
+    f = 6;
+    g = 7;
+    tmp = fonction1(-1, -2, -3, -4, -5, -6, -7, -8, -9, -10, -11);
+    h = 8;
+    i = 9;
+    j = 10;
+    k = 11;
+    return a + b+c+d+e+f+g+h+i+j+k+bonjour + fonction2() ;
+}

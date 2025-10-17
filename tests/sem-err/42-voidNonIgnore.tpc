@@ -1,0 +1,37 @@
+// VoidInvalidUse
+/* expression char && void */
+
+int a;
+
+void f(void){}
+
+int main(void){
+    static char b;
+
+    if (b && a)
+    if (b + a) 
+    if (b - a) 
+    if (b * a) 
+    if (b || a) 
+    if (!a + b) 
+    if (1) 
+    if (1) 
+    if (1) 
+    if (1) 
+    if (1) 
+    if (1) {
+        if (0) return 1;
+        else
+            if (1) 
+            if (1) 
+            if (1) 
+            if (1) 
+            if (1) 
+            if (1) 
+            if (1) 
+            if (f()) 
+            if (1) 
+                return a + b * a;
+    }
+    return 1; 
+}

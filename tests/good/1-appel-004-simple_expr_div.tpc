@@ -1,0 +1,6 @@
+// >>> 42
+
+/* dicise 2 entiers */
+int f(void){
+    return 84 / 2;
+}int main(void){return f();}

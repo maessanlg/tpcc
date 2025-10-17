@@ -1,0 +1,6 @@
+// >>> 0
+
+/* égation bool fausse */
+int main(void){
+    return ! 'a';
+}

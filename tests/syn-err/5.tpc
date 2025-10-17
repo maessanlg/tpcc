@@ -1,0 +1,8 @@
+int sumRec(int n) {
+    static char ;
+    if (n <= 0) {
+        return 0;
+    } else {
+        return n + sumRec(n - 1);
+    }
+}

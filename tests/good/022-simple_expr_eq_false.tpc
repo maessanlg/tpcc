@@ -1,0 +1,7 @@
+// >>> 0
+
+/* egalité fausse ; suppose que le - et le ! sont traités correctement */
+
+int main(void){
+    return (! 0) == ! - 1;
+}

@@ -1,0 +1,7 @@
+// NoMain
+/* Mauvaise val de retour du main */
+
+
+char main(void){
+    return 'a'; 
+}

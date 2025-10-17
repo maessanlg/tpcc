@@ -1,0 +1,7 @@
+// >>> 1
+
+/* negalité vrai (compliqué) */
+
+int main(void){
+    return -97 != ! - 'a';
+}

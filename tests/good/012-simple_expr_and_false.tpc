@@ -1,0 +1,6 @@
+// >>> 0
+
+/* et bool faux*/
+int main(void){
+    return 0 && 0;
+}

@@ -1,0 +1,7 @@
+// VoidInvalidUse
+/* expression char && void */
+
+int main(int a){
+    static int a;
+    return 1;
+}

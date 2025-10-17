@@ -1,0 +1,11 @@
+
+
+int main(void){
+    int n;
+    n = 0;
+
+    if (getint() == 1){
+        return 1;
+    }
+    return 0;
+}

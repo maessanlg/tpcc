@@ -1,0 +1,11 @@
+void g(char a){}
+
+int main(void){
+
+    if (g('a')){          // <--- erreur "void value not ignored as it ought to be"
+        return 0;       
+    }
+    else {
+        return 1;
+    }   
+}

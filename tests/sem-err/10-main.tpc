@@ -1,0 +1,3 @@
+// NoMain
+/* Pas de main */
+void f(void){}

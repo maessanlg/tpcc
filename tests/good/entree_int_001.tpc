@@ -1,0 +1,11 @@
+
+
+int main(void){
+    int n;
+    n = 0;
+    
+    while (getint() != '\n')
+        n = n + 1;
+
+    return n;
+}

@@ -1,0 +1,6 @@
+// >>> 42
+
+/* multiplie 2 entiers */
+int main(void){
+    return 2 * 21;
+}

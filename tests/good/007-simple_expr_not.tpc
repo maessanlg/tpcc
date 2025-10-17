@@ -1,0 +1,6 @@
+// >>> 1
+
+/* négation bool vraie */
+int main(void){
+    return ! 0;
+}

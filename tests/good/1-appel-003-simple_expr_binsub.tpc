@@ -1,0 +1,7 @@
+// >>> 98
+
+/* soustrait 2 entiers */
+
+int f(void){
+    return 'c' - 1;
+}int main(void){return f();}

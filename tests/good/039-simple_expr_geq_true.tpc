@@ -1,0 +1,7 @@
+// >>> 1
+
+/* geq un peu compliqué vrai */
+
+int main(void){
+    return ( ! - 'a') >=  (! 1);
+}

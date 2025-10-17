@@ -1,0 +1,10 @@
+// WrongReturn
+/* return un id de var de type char alors que void attendu */
+
+void f(char a){
+    return a;
+}
+
+int main(void){
+    return 0;
+}

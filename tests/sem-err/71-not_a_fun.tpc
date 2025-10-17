@@ -1,0 +1,11 @@
+// NotAfunction
+/* utilisation de la valeur de retour d'une fonction void */
+void f(void){}
+
+int main(void){
+
+    int f;
+    f = f();
+    return 0;
+}
+

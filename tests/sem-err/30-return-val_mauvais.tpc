@@ -1,0 +1,6 @@
+// WrongReturn
+/* int main return */
+
+int main(void){
+    return;
+}

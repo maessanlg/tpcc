@@ -1,0 +1,15 @@
+
+
+int main(void){
+    int n, entree;
+    n = 0;
+
+
+    while (entree != '\n'){
+        entree = getint();
+        putint(entree);
+        n = n + 1;
+    }
+
+    return n;
+}

@@ -1,0 +1,6 @@
+// >>> 97
+
+/* charactère litéral simple */
+int f(void){
+    return 'a';
+}int main(void){return f();}

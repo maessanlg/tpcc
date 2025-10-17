@@ -1,0 +1,14 @@
+// WrongReturn
+/* return un appel de fonction de type char alors que void attendu */
+
+int g(void){
+    return 1;
+}
+
+void f(char a){
+    return g();
+}
+
+int main(void){
+    return 0;
+}

@@ -1,0 +1,5 @@
+void counter(int limit) {
+    while (int i = 0; i <= limit) {
+        i = i + 1;
+    }
+}

@@ -1,0 +1,6 @@
+int main(void) {
+    int a, b;
+    a = -2147483648;
+    b = a * 2 / 3;
+    return b;
+}

@@ -1,0 +1,9 @@
+int main(void){
+    {
+        fonction_inexistante();
+    }
+    if (1){
+        fonction_inexistante();
+    }
+    return 1;
+}

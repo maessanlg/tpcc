@@ -1,0 +1,7 @@
+// >>> 1
+
+/* ou bool vrai */
+
+int f(void){
+    return 0 || -'1';
+}int main(void){return f();}

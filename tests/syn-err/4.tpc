@@ -1,0 +1,7 @@
+void printMsg(char letter) {
+    if (letter == 'A') {
+        printf("Première lettre de l'alphabet");
+    } else {
+        printf("Lettre différente");
+    }
+}

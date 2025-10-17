@@ -1,0 +1,5 @@
+int main(void){
+    char a;
+    a = 1;
+    return a;
+}

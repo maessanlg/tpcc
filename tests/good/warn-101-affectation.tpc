@@ -1,0 +1,9 @@
+char f(void){
+    return '\0';
+}
+
+int main(void){
+    char a; 
+    a = f() + 1;
+    return a;
+}

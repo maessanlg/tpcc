@@ -1,0 +1,8 @@
+// VoidInvalidUse
+/* expression char && void */
+
+int f(void){return 1;}
+
+int main(int f){
+    return f(1);
+}

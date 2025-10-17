@@ -1,0 +1,7 @@
+// >>> 1
+
+/* leq vrai entre entier */
+
+int f(void){
+    return 'a' <= 97;
+}int main(void){return f();}

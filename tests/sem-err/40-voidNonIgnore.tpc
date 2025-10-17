@@ -1,0 +1,8 @@
+// VoidNotIgnored
+/* int main return void*/
+
+void f(void){}
+
+int main(void){
+    return f();
+}

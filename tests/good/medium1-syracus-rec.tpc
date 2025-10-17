@@ -1,0 +1,16 @@
+
+int syracuse_steps(int n){
+    if (n <= 1){
+        return 0;
+    }
+    else if (n % 2 == 0){
+        return 1 + syracuse_steps(n / 2);
+    }
+    else {
+        return 1 + syracuse_steps(3 * n + 1);
+    }
+}
+
+int main(void){
+    return syracuse_steps(10);
+}

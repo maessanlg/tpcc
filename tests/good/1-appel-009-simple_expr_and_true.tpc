@@ -1,0 +1,6 @@
+// >>> 1
+
+/* et bool vrai */
+int f(void){
+    return 'a' && 'a';
+}int main(void){return f();}

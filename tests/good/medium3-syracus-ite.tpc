@@ -1,0 +1,21 @@
+
+int syracuse_steps(int n){
+    int steps;
+    int tmp;
+    steps = 0;
+
+    while (n > 1){
+        steps = steps + 1;
+        tmp = n;
+        if (tmp % 2 == 0)
+            n = n  / 2;
+        if (tmp % 2 == 1)
+            n = n * 3 + 1;
+    }
+
+    return steps;
+}
+
+int main(void){
+    return syracuse_steps(10);
+}

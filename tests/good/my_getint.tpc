@@ -1,0 +1,35 @@
+
+
+int main(void){
+    int number;
+    int lu;
+    int neg;
+
+    number = 0;
+
+    lu = getchar();
+
+    if (lu == '-'){
+        neg = 1;
+        lu = getchar();
+    }
+    else if (lu == '+')
+        lu = getchar();
+
+    
+    while (1) { // eof ??
+        lu = lu - '0';
+        if (!(lu >= 0 && lu <= 9))
+            return 5;
+        
+        number = number * 10 + lu;
+        lu = getchar();
+        
+        if (lu == '\n')
+            if (neg == 1)
+                return -number;
+            else 
+                return number;
+    }
+    return 0;
+}

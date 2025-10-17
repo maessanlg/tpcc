@@ -1,0 +1,55 @@
+int bonjour;
+char a;
+char b;
+char c;
+char d;
+char e;
+char f;
+char g;
+char h;
+char i;
+char j;
+char k;
+
+
+
+int fonction(void){
+    a = 1;
+    b = 2;
+    c = 3;
+    d = 4;
+    e = 5;
+    f = 6;
+    g = 7;
+    h = 8;
+    i = 9;
+    j = 10;
+    k = 11;
+    return a + b+c+d+e+f+g+h+i+j+k+bonjour;
+}
+
+int main(void){
+    static char a;
+    static char b;
+    static char c;
+    static char d;
+    static char e;
+    static char f;
+    static char g;
+    static char h;
+    static char i;
+    static char j;
+    static char k;
+    a = 1;
+    b = 2;
+    c = 3;
+    d = 4;
+    e = 5;
+    f = 6;
+    g = 7;
+    h = 8;
+    i = 9;
+    j = 10;
+    k = 11;
+    return a + b+c+d+e+f+g+h+i+j+k+bonjour + fonction();
+}

@@ -1,0 +1,8 @@
+
+char f(char a, char b, char c, char d, char e, char f){
+    return a + b + c + d + e + f;
+}
+
+int main(void){
+    return f(1, 2, 3, 4, 4, 5);
+}

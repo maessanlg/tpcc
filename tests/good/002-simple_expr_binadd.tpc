@@ -1,0 +1,7 @@
+// >>> 98
+
+/* additione 2 entiers */
+
+int main(void){
+    return 1 + 'a';
+}

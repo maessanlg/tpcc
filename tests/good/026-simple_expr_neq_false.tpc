@@ -1,0 +1,7 @@
+// >>> 0
+
+/* negalité faux  */
+
+int main(void){
+    return 0 != 0;
+}
